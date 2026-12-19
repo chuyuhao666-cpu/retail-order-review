@@ -61,4 +61,4 @@ python run.py
 
 Chen, D. (2015). [Online Retail](https://doi.org/10.24432/C5BW33). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本项目筛选了国家与时间，聚合并重新计算了指标；衍生数据表按相同许可提供。与数据提供方无雇佣或合作关系。
 
-这是基于公开数据的学习作品。代码、自动校验和解读初稿借助生成式 AI 制作，非企业实习或线上业务成果。
+
