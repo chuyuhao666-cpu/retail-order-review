@@ -1,0 +1,9 @@
+data/
+*.zip
+*.sqlite*
+*.db
+__pycache__/
+.venv/
+~$*
+.env*
+.DS_Store
